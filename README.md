@@ -2,7 +2,7 @@
 
 A living directory of global AI and technology opportunities curated by Tomide Williams. Discover ways to learn, earn, build and advance your career.
 
-[Make a copy of the Google Sheet](https://docs.google.com/spreadsheets/d/1mHoyoS7vZ2qJZTlsY3yGOaQVcVyXGtH9vCu-Tp-PRwE/copy) · [View live directory](https://docs.google.com/spreadsheets/d/1mHoyoS7vZ2qJZTlsY3yGOaQVcVyXGtH9vCu-Tp-PRwE/edit) · [CSV dataset](opportunities.csv)
+[Make a copy of the Google Sheet](https://docs.google.com/spreadsheets/d/1mHoyoS7vZ2qJZTlsY3yGOaQVcVyXGtH9vCu-Tp-PRwE/copy?utm_source=chatgpt.com) · [View live directory](https://docs.google.com/spreadsheets/d/1mHoyoS7vZ2qJZTlsY3yGOaQVcVyXGtH9vCu-Tp-PRwE/edit) · [CSV dataset](opportunities.csv)
 
 Research leads are included with their status; unverified entries are not confirmed offers. Always check official eligibility and deadlines before applying.
 
